@@ -21,7 +21,5 @@ This is where I share my projects, experiments and whatever I'm currently tinker
 
 - ♟️ I solve chess tactics on Lichess
 - 𓀫 Always learning new jump rope tricks
-- 🌿 I love slowing down and contemplating nature
-- 🌍 Fluent in French, English and Python (in decreasing order of grammar mistakes)
+- 🌍 Fluent in French, English and Python
 - 📬 Happy to chat: mhiouah.badre@gmail.com
-- 📄 My CV: [download](./CV_Badre_Mhiouah.pdf)
